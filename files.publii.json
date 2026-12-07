@@ -122,7 +122,7 @@
     {
         "path": "/authors/jessica-j-sumner/index.html",
         "type": "file",
-        "md5": "7d8fb58e85d3584678a46630962ea2ed"
+        "md5": "8cad903f540f455b1cbc3a4bec57664f"
     },
     {
         "path": "authors/jessica-j-sumner/page",
@@ -137,7 +137,7 @@
     {
         "path": "/authors/jessica-j-sumner/page/2/index.html",
         "type": "file",
-        "md5": "1cd95ad48f8f57cf18a77d26fb627376"
+        "md5": "4d1d7fd0f2c2e8c5b52d471e5db8a683"
     },
     {
         "path": "authors/jessica-j-sumner/page/3",
@@ -147,7 +147,17 @@
     {
         "path": "/authors/jessica-j-sumner/page/3/index.html",
         "type": "file",
-        "md5": "fa0c3a71f3215a7d7b45363a7c6963ef"
+        "md5": "76893f3ed54bd3897a6c9b82ad4f2c27"
+    },
+    {
+        "path": "authors/jessica-j-sumner/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/jessica-j-sumner/page/4/index.html",
+        "type": "file",
+        "md5": "3231fe7c054c06f4dff05721fc612bab"
     },
     {
         "path": "bringing-natural-beauty-and-fresh-style-into-your-home",
@@ -157,7 +167,7 @@
     {
         "path": "/bringing-natural-beauty-and-fresh-style-into-your-home/index.html",
         "type": "file",
-        "md5": "c490b0f5a2c1ace058e88003779b880a"
+        "md5": "4cb88573f47685d9222e5b9e7662b4a3"
     },
     {
         "path": "bringing-natural-beauty-and-tropical-elegance-into-your-home",
@@ -167,7 +177,7 @@
     {
         "path": "/bringing-natural-beauty-and-tropical-elegance-into-your-home/index.html",
         "type": "file",
-        "md5": "9e720a8e38251d0f122af017f91c9160"
+        "md5": "029c01f1e111e10b06a3339b05834868"
     },
     {
         "path": "bringing-natural-beauty-into-your-home-with-low-maintenance-plants",
@@ -197,7 +207,7 @@
     {
         "path": "/create-a-relaxing-and-stylish-space-with-unique-seating-designs/index.html",
         "type": "file",
-        "md5": "de27bb190a4ea98064b85efe46522a57"
+        "md5": "4665dbe040ab2db76f8213b8202498f8"
     },
     {
         "path": "create-a-relaxing-retreat-with-stylish-outdoor-garden-seating",
@@ -257,7 +267,17 @@
     {
         "path": "/creating-a-magical-atmosphere-with-outdoor-lighting/index.html",
         "type": "file",
-        "md5": "b36ab37f3b79a4f19b73b709a0aaf812"
+        "md5": "eb5c01bf3bf4c69080e95147965345e5"
+    },
+    {
+        "path": "creating-a-quieter-and-more-comfortable-environment-with-modern-sound-solutions",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-a-quieter-and-more-comfortable-environment-with-modern-sound-solutions/index.html",
+        "type": "file",
+        "md5": "529e199462dae73cd047fa09f604bcd9"
     },
     {
         "path": "creating-a-relaxing-outdoor-retreat-with-comfortable-garden-furniture",
@@ -287,7 +307,7 @@
     {
         "path": "/creating-a-warm-and-inviting-atmosphere-with-decorative-lighting/index.html",
         "type": "file",
-        "md5": "6802f07b1852be2f0c8d91a0aeed1592"
+        "md5": "6333e7162c53aa7ac0553ad6524d0f7b"
     },
     {
         "path": "creating-comfortable-and-stylish-outdoor-living-spaces",
@@ -337,7 +357,7 @@
     {
         "path": "/elevate-your-outdoor-space-with-comfort-and-contemporary-style/index.html",
         "type": "file",
-        "md5": "c47a3c118653415a6f49eacd247347de"
+        "md5": "6a699b769a00264647e4f120fa9bead9"
     },
     {
         "path": "elevating-interior-design-with-decorative-and-functional-wall-lighting",
@@ -372,12 +392,12 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "3804ef1acc8a6308f9d38a3f35c7705d"
+        "md5": "81c56bd03a6e3ca535238610dd856d56"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "67791dfb5fe514d4adfccfefc0dd0f55"
+        "md5": "96fcf6adf08199ff2a8e7c6356822e90"
     },
     {
         "path": "folding-tables-smart-space-saving-furniture-for-balconies-and-terraces",
@@ -407,7 +427,7 @@
     {
         "path": "/hanging-chairs-stylish-and-comfortable-seating-for-modern-homes/index.html",
         "type": "file",
-        "md5": "69bae24d61ec1161a040d23adf8894a3"
+        "md5": "b30f75ad0ed0f377a767b8e5dc79a709"
     },
     {
         "path": "how-to-create-a-stylish-and-comfortable-outdoor-living-space",
@@ -422,7 +442,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "e79f28af4268ff40998efc4d3bac7481"
+        "md5": "13339a560afd1bea5cf506616116aea8"
     },
     {
         "path": "media",
@@ -2465,6 +2485,171 @@
         "md5": "902888d7afe688bd516320243fc31228"
     },
     {
+        "path": "media/posts/47",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/47/images-95.jpg",
+        "type": "file",
+        "md5": "7fd3eea4ab104100819bb1535c194105"
+    },
+    {
+        "path": "/media/posts/47/images-96.jpg",
+        "type": "file",
+        "md5": "62389eec2fb0a8bac750b0ac3cb70f02"
+    },
+    {
+        "path": "media/posts/47/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/47/responsive/images-95-lg.jpg",
+        "type": "file",
+        "md5": "596ad31765d047cf2b711cb8208c7655"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-95-md.jpg",
+        "type": "file",
+        "md5": "596ad31765d047cf2b711cb8208c7655"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-95-sm.jpg",
+        "type": "file",
+        "md5": "d4398d59659098fa2b2f059ed92265ac"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-95-xs.jpg",
+        "type": "file",
+        "md5": "ef27538166e669aa000b36efae5fddac"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-96-md.jpg",
+        "type": "file",
+        "md5": "fd6382bce675f5274a2bb1d6b17d0ed0"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-96-sm.jpg",
+        "type": "file",
+        "md5": "fd6382bce675f5274a2bb1d6b17d0ed0"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-96-xs.jpg",
+        "type": "file",
+        "md5": "f8e42b2821725daf0e790c7a4e5ed80d"
+    },
+    {
+        "path": "media/posts/48",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/48/images-97.jpg",
+        "type": "file",
+        "md5": "cb14d33841abe430ff7b11e07a0bb92a"
+    },
+    {
+        "path": "/media/posts/48/images-98.jpg",
+        "type": "file",
+        "md5": "8ee1a74a7f924ba7c69087312dacbedc"
+    },
+    {
+        "path": "media/posts/48/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/48/responsive/images-97-lg.jpg",
+        "type": "file",
+        "md5": "a4a575bf4ddac845e2a65497f14fcbb8"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-97-md.jpg",
+        "type": "file",
+        "md5": "a4a575bf4ddac845e2a65497f14fcbb8"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-97-sm.jpg",
+        "type": "file",
+        "md5": "d4356c1d42deca1cb1349dcf2ea35668"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-97-xs.jpg",
+        "type": "file",
+        "md5": "e365d483e0d6d2ba7d665c9f931c1a02"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-98-md.jpg",
+        "type": "file",
+        "md5": "26650d02a0aa9805a24fdbbfb8f9b558"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-98-sm.jpg",
+        "type": "file",
+        "md5": "b4d15657114cb9bc9d122b878b364df7"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-98-xs.jpg",
+        "type": "file",
+        "md5": "147883936349fc9388afb4e49fe8efff"
+    },
+    {
+        "path": "media/posts/49",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/49/images-100.jpg",
+        "type": "file",
+        "md5": "0930bd71dda76a50d7106ca39adc90ef"
+    },
+    {
+        "path": "/media/posts/49/images-99.jpg",
+        "type": "file",
+        "md5": "d48a565b5f95f86df184a2fe95b03ba9"
+    },
+    {
+        "path": "media/posts/49/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/49/responsive/images-100-md.jpg",
+        "type": "file",
+        "md5": "f197e7250e757aa569fb3c3e56e6068a"
+    },
+    {
+        "path": "/media/posts/49/responsive/images-100-sm.jpg",
+        "type": "file",
+        "md5": "f197e7250e757aa569fb3c3e56e6068a"
+    },
+    {
+        "path": "/media/posts/49/responsive/images-100-xs.jpg",
+        "type": "file",
+        "md5": "cc025046ef3b6931525af21a42767d4c"
+    },
+    {
+        "path": "/media/posts/49/responsive/images-99-lg.jpg",
+        "type": "file",
+        "md5": "83289badc5382ab819a33a3823ec6cde"
+    },
+    {
+        "path": "/media/posts/49/responsive/images-99-md.jpg",
+        "type": "file",
+        "md5": "83289badc5382ab819a33a3823ec6cde"
+    },
+    {
+        "path": "/media/posts/49/responsive/images-99-sm.jpg",
+        "type": "file",
+        "md5": "83289badc5382ab819a33a3823ec6cde"
+    },
+    {
+        "path": "/media/posts/49/responsive/images-99-xs.jpg",
+        "type": "file",
+        "md5": "eec91c70517dbc3fc51f3762acc5e8ef"
+    },
+    {
         "path": "media/posts/5",
         "type": "directory",
         "md5": false
@@ -2518,6 +2703,61 @@
         "path": "/media/posts/5/responsive/km-xs.jpg",
         "type": "file",
         "md5": "70c5d04d88c8eae9dadf8519fd15626d"
+    },
+    {
+        "path": "media/posts/50",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/50/images-2026-12-07T203902.190.jpg",
+        "type": "file",
+        "md5": "03fa680e258b40c8d228b6750b0cdc36"
+    },
+    {
+        "path": "/media/posts/50/images-2026-12-07T203907.963.jpg",
+        "type": "file",
+        "md5": "3a5c09e81cb17e33ee1f5455e9dc6cc1"
+    },
+    {
+        "path": "media/posts/50/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203902.190-lg.jpg",
+        "type": "file",
+        "md5": "6df456bf9ac1e4e1e14f458062c052e6"
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203902.190-md.jpg",
+        "type": "file",
+        "md5": "6df456bf9ac1e4e1e14f458062c052e6"
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203902.190-sm.jpg",
+        "type": "file",
+        "md5": "6df456bf9ac1e4e1e14f458062c052e6"
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203902.190-xs.jpg",
+        "type": "file",
+        "md5": "335d93fbff7594516c1dd78d17cfa77a"
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203907.963-md.jpg",
+        "type": "file",
+        "md5": "1f83517d080f33ecf2f55f28d5292ca4"
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203907.963-sm.jpg",
+        "type": "file",
+        "md5": "e40213690a50f31fc8bd19820ef1c9e5"
+    },
+    {
+        "path": "/media/posts/50/responsive/images-2026-12-07T203907.963-xs.jpg",
+        "type": "file",
+        "md5": "e32d1dff411a4b8733cb936cda79060f"
     },
     {
         "path": "media/posts/6",
@@ -2797,7 +3037,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "2cbcb9b9b557f99a3d68c1c710d61046"
+        "md5": "e0aad2d22087a4b2d8a2bba521c32691"
     },
     {
         "path": "page/3",
@@ -2807,7 +3047,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "570571178e19dc5edb863cb1f0df560a"
+        "md5": "2a54280d2fd5e81fe2dab6962084f937"
     },
     {
         "path": "page/4",
@@ -2817,7 +3057,7 @@
     {
         "path": "/page/4/index.html",
         "type": "file",
-        "md5": "fd43d96c17625dddbdb4a2d69c025798"
+        "md5": "aabf589be5df2e4f9217353177254210"
     },
     {
         "path": "page/5",
@@ -2827,7 +3067,17 @@
     {
         "path": "/page/5/index.html",
         "type": "file",
-        "md5": "41f22ee3e11e54206c44910c1c9a610a"
+        "md5": "d41fe7f41c210523aca866074239774e"
+    },
+    {
+        "path": "potted-palms-bringing-natural-beauty-and-tropical-elegance-into-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/potted-palms-bringing-natural-beauty-and-tropical-elegance-into-your-home/index.html",
+        "type": "file",
+        "md5": "497400ee9adc80c36210092e8cf1166d"
     },
     {
         "path": "potted-palms-elevate-your-interior-design-with-beautiful-indoor-houseplants",
@@ -2847,7 +3097,7 @@
     {
         "path": "/practical-and-stylish-solutions-for-balcony-and-terrace-furniture/index.html",
         "type": "file",
-        "md5": "000e82781ae92d6cee379d6438748363"
+        "md5": "440c7e3cbefd348e6022f4801c019119"
     },
     {
         "path": "privacy-policy",
@@ -2867,7 +3117,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "aaaf11e30d5cd0f20a4f3c7f2aa692e5"
+        "md5": "358a8dcb8a7743bff4bb1ec7dd37236f"
     },
     {
         "path": "sitemap.xsl",
@@ -2883,6 +3133,16 @@
         "path": "/snake-plants-a-practical-guide-to-beautiful-and-resilient-indoor-houseplants/index.html",
         "type": "file",
         "md5": "68e0a3b19c3f597e09abde1414b2d39f"
+    },
+    {
+        "path": "string-lights-creating-a-warm-and-inviting-atmosphere-in-any-space",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/string-lights-creating-a-warm-and-inviting-atmosphere-in-any-space/index.html",
+        "type": "file",
+        "md5": "d72851168e39dd163a5eb863fde463a0"
     },
     {
         "path": "string-lights-stylish-outdoor-illumination-for-every-landscape",
@@ -2927,7 +3187,7 @@
     {
         "path": "/tags/balcony-and-terrace-furniture/index.html",
         "type": "file",
-        "md5": "eae6405ca25b387a85924c42eb351215"
+        "md5": "08ed4bd8d69bb817c16db039505abd64"
     },
     {
         "path": "tags/balcony-shelves",
@@ -2947,7 +3207,7 @@
     {
         "path": "/tags/compact-bistro-sets/index.html",
         "type": "file",
-        "md5": "46a3f9f538f5bfb291bb15de88b69a7c"
+        "md5": "fd26ae0580e448e777d35c167f79627b"
     },
     {
         "path": "tags/folding-tables",
@@ -3002,7 +3262,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "6a4898d8b92342fcede5b374eefb6f3c"
+        "md5": "0252ea13a5bd933125c5d4b537711c2b"
     },
     {
         "path": "tags/indoor-houseplants",
@@ -3012,7 +3272,7 @@
     {
         "path": "/tags/indoor-houseplants/index.html",
         "type": "file",
-        "md5": "6fa07d2334ee66f87f47cd8b293f2fc1"
+        "md5": "20e563cf32c0af3f55bd72210a9aed4d"
     },
     {
         "path": "tags/indoor-houseplants/page",
@@ -3027,7 +3287,7 @@
     {
         "path": "/tags/indoor-houseplants/page/2/index.html",
         "type": "file",
-        "md5": "9755bc2dbe5fad3d160ccb09c1415590"
+        "md5": "66220061762e8a9c85cebe38f719c4e2"
     },
     {
         "path": "tags/landscape-and-exterior-lighting",
@@ -3037,7 +3297,7 @@
     {
         "path": "/tags/landscape-and-exterior-lighting/index.html",
         "type": "file",
-        "md5": "23316080a08cfeb72be522e86b55d8db"
+        "md5": "155d042e46f6a878f0ee0fd34dcf0960"
     },
     {
         "path": "tags/outdoor-garden-seating",
@@ -3047,7 +3307,7 @@
     {
         "path": "/tags/outdoor-garden-seating/index.html",
         "type": "file",
-        "md5": "a3139505ab5b52dc73027760c6b5e25d"
+        "md5": "a21b7fbf9e29b24799bda23616cb2ead"
     },
     {
         "path": "tags/outdoor-garden-seating/page",
@@ -3062,7 +3322,7 @@
     {
         "path": "/tags/outdoor-garden-seating/page/2/index.html",
         "type": "file",
-        "md5": "65fbc704298805a2d94c20f061d65ff0"
+        "md5": "8d6980770da8c2078ddff144a3ded2a8"
     },
     {
         "path": "tags/pathway-lights",
@@ -3082,7 +3342,7 @@
     {
         "path": "/tags/potted-palms/index.html",
         "type": "file",
-        "md5": "54c193053d28c87dfdaf30acf166cc08"
+        "md5": "8bde5e600589087857924cb8086d8341"
     },
     {
         "path": "tags/rattan-sectionals",
@@ -3132,7 +3392,7 @@
     {
         "path": "/tags/string-lights/index.html",
         "type": "file",
-        "md5": "4e94ef328627e97107baafca4c7ace05"
+        "md5": "62473e76e11fd65718e89917762d48fd"
     },
     {
         "path": "tags/succulents",
@@ -3172,7 +3432,7 @@
     {
         "path": "/tags/weatherproof-sofas/index.html",
         "type": "file",
-        "md5": "f6406fd3df752f23a9500910125f8ae8"
+        "md5": "e31372018229e7c3fa47ed1f7b1d6a47"
     },
     {
         "path": "the-ultimate-choice-for-stylish-and-practical-outdoor-garden-seating",
@@ -3242,7 +3502,7 @@
     {
         "path": "/transforming-outdoor-spaces-with-smart-storage-and-decorative-solutions/index.html",
         "type": "file",
-        "md5": "6e5370fdfb777d75bf32285177f1424f"
+        "md5": "85c9b780da089c231034920ad8adcb98"
     },
     {
         "path": "versatile-furniture-for-modern-balconies-and-terraces",
@@ -3252,7 +3512,7 @@
     {
         "path": "/versatile-furniture-for-modern-balconies-and-terraces/index.html",
         "type": "file",
-        "md5": "5feb9c3eae7065f1d2fcf96860adcf62"
+        "md5": "c625afbdea6b7eb8f79bb8a2900dce68"
     },
     {
         "path": "wall-sconces-stylish-and-functional-solutions-for-landscape-and-exterior-lighting",
@@ -3273,5 +3533,15 @@
         "path": "/weatherproof-sofas-create-a-beautiful-and-durable-outdoor-garden-seating-area/index.html",
         "type": "file",
         "md5": "aa7d698aaf84720b7dc068a2948138cf"
+    },
+    {
+        "path": "weatherproof-sofas-creating-comfortable-and-stylish-outdoor-living-spaces",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/weatherproof-sofas-creating-comfortable-and-stylish-outdoor-living-spaces/index.html",
+        "type": "file",
+        "md5": "4070e27ad9ecd46d7d4bc996af1ebb34"
     }
 ]
